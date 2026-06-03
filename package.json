@@ -1,0 +1,44 @@
+{
+  "name": "pi-context-policy",
+  "version": "0.1.0",
+  "description": "OMP/Pi extension for per-project context file, skill, and MCP loading policy.",
+  "author": "JJ Phonsot",
+  "license": "MIT",
+  "homepage": "https://github.com/sunnymind369/pi-context-policy#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunnymind369/pi-context-policy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sunnymind369/pi-context-policy/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "context",
+    "skills",
+    "mcp"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/context-policy.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
